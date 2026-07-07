@@ -1,7 +1,7 @@
 const menu = [
 {
 name:"Zinger Burger",
-image:"assets/burger.png",
+image:"burger.png",
 description:"Crispy chicken with spicy sauce.",
 calories:"650 kcal",
 price:"₹249",
@@ -10,7 +10,7 @@ link:"https://menu-verse-zeta.vercel.app/?item=burger"
 
 {
 name:"Pepperoni Pizza",
-image:"assets/piza.png",
+image:"piza.png",
 description:"Stone baked pepperoni pizza.",
 calories:"820 kcal",
 price:"₹499",
@@ -19,7 +19,7 @@ link:"https://menu-verse-zeta.vercel.app/?item=pizza"
 
 {
 name:"T-Bone Steak",
-image:"assets/steakk.png",
+image:"steakk.png",
 description:"Premium grilled steak.",
 calories:"930 kcal",
 price:"₹999",
@@ -28,7 +28,7 @@ link:"https://menu-verse-zeta.vercel.app/?item=steak"
 
 {
 name:"Comboo",
-image:"assets/comboo.png",
+image:"comboo.png",
 description:"Chicken, fries and drink.",
 calories:"1180 kcal",
 price:"₹699",
@@ -37,7 +37,7 @@ link:"https://menu-verse-zeta.vercel.app/?item=combo"
 
 {
 name:"Cookiee",
-image:"assets/cookiee.png",
+image:"cookiee.png",
 description:"Fresh baked chocolate cookie.",
 calories:"340 kcal",
 price:"₹149",
